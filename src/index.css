@@ -1,3 +1,148 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #060b19;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+  }
+}
+
+/* Adaptation automatique du thème sombre Teepi Services (style Pointeuse) */
+.bg-slate-50,
+.bg-gray-50 {
+  background-color: #060b19 !important;
+}
+
+.bg-white {
+  background-color: #0f172a !important;
+  border-color: #1e293b !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.45) !important;
+}
+
+.bg-slate-100,
+.bg-gray-100 {
+  background-color: #162033 !important;
+}
+
+.hover\:bg-slate-50:hover,
+.hover\:bg-gray-50:hover,
+.hover\:bg-slate-100:hover {
+  background-color: #17233b !important;
+}
+
+/* Textes clairs sur fond sombre */
+.text-slate-900,
+.text-slate-800,
+.text-gray-900,
+.text-gray-800 {
+  color: #f8fafc !important;
+}
+
+.text-slate-700,
+.text-gray-700 {
+  color: #cbd5e1 !important;
+}
+
+.text-slate-600,
+.text-slate-500,
+.text-gray-600,
+.text-gray-500 {
+  color: #94a3b8 !important;
+}
+
+/* Bordures fines façon cartes Pointeuse */
+.border-slate-200,
+.border-slate-300,
+.border-gray-200,
+.border-gray-300,
+.divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b !important;
+}
+
+/* Champs de saisie, sélecteurs et formulaires sombres */
+input,
+select,
+textarea {
+  background-color: #131d31 !important;
+  color: #f8fafc !important;
+  border: 1px solid #26354f !important;
+  border-radius: 0.75rem !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none !important;
+  border-color: #0284c7 !important;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.3) !important;
+}
+
+/* En-têtes de tableaux façon Pointeuse */
+thead,
+thead tr,
+thead th {
+  background-color: #131c31 !important;
+  color: #94a3b8 !important;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+}
+
+/* Boutons arrondis modernes */
+button {
+  border-radius: 0.75rem;
+  transition: all 0.18s ease;
+}
+
+/* Badges de statut adaptés au thème sombre */
+.bg-emerald-50,
+.bg-emerald-100,
+.bg-green-100 {
+  background-color: rgba(16, 185, 129, 0.16) !important;
+}
+.text-emerald-700,
+.text-emerald-800,
+.text-green-700 {
+  color: #34d399 !important;
+}
+
+.bg-amber-50,
+.bg-amber-100,
+.bg-yellow-100 {
+  background-color: rgba(245, 158, 11, 0.16) !important;
+}
+.text-amber-700,
+.text-amber-800,
+.text-yellow-700 {
+  color: #fbbf24 !important;
+}
+
+.bg-red-50,
+.bg-red-100,
+.bg-rose-100 {
+  background-color: rgba(244, 63, 94, 0.16) !important;
+}
+.text-red-700,
+.text-red-800,
+.text-rose-700 {
+  color: #fb7185 !important;
+}
+
+.bg-blue-50,
+.bg-blue-100,
+.bg-indigo-100 {
+  background-color: rgba(56, 189, 248, 0.16) !important;
+}
+.text-blue-700,
+.text-indigo-700 {
+  color: #38bdf8 !important;
+}
